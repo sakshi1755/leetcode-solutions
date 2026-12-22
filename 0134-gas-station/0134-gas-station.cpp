@@ -1,27 +1,25 @@
 class Solution {
 public:
     int canCompleteCircuit(vector<int>& gas, vector<int>& cost) {
-        int n=gas.size();
-        vector<int>netgas(n);
-        int sum=0;
-        for(int i=0; i<n;i++){
-            netgas[i]=gas[i]-cost[i];
-            sum+=netgas[i];
+        int n = gas.size();
+        vector<int> diff(n);
+        int t = 0;
+        for (int i = 0; i < n; i++) {
+            diff[i] = (gas[i] - cost[i]);
+            t += (gas[i] - cost[i]);
         }
-        if(sum<0)return -1;
+        if(t<0)return -1;
         int ans=0;
-        
-            int max=0;
-            
-            for(int i=0;i<n;i++){
-                  max=max+netgas[i];
-                  if(max<0){
-                    max=0;
-                    ans=i+1;
-                  }
+        int curr=0;
+        for(int i=0;i<n;i++){
+            curr+=diff[i];
+            if(curr<0){
+                curr=0;
+
+                ans=i+1;
             }
-        
+
+        }
         return ans;
-        
     }
 };
