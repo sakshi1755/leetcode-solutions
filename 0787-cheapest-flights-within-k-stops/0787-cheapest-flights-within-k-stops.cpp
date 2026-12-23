@@ -8,15 +8,14 @@ public:
         if (dp[src][k] != -1) return dp[src][k];
 
         long long best = LLONG_MAX;
-        for (auto& e : adj[src]) {
-            long long pp = solve(e.first, dst, adj, dp, k - 1);
-            if (pp != LLONG_MAX) best = min(best, pp + e.second);
+        for (auto& [u, p] : adj[src]) {
+            long long pp = solve(u, dst, adj, dp, k - 1);
+            if (pp != LLONG_MAX) best = min(best, pp + p);
         }
         return dp[src][k] = best;
     }
 
-    int findCheapestPrice(int n, vector<vector<int>>& flights,
-                          int src, int dst, int k) {
+    int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {
         vector<vector<pair<int,int>>> adj(n);
         for (auto& f : flights) adj[f[0]].push_back({f[1], f[2]});
 
