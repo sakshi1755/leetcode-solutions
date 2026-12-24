@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/sakshi1755/leetcode-solutions/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/sakshi1755/leetcode-solutions/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/sakshi1755/leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sakshi1755/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/sakshi1755/leetcode-solutions/tree/master/0368-largest-divisible-subset) |
 | [0380-insert-delete-getrandom-o1](https://github.com/sakshi1755/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0412-fizz-buzz](https://github.com/sakshi1755/leetcode-solutions/tree/master/0412-fizz-buzz) |
@@ -1813,6 +1814,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sakshi1755/leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sakshi1755/leetcode-solutions/tree/master/0319-bulb-switcher) |
 ## Concurrency
 |  |
 | ------- |
