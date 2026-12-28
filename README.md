@@ -374,6 +374,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sakshi1755/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/sakshi1755/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sakshi1755/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sakshi1755/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/sakshi1755/leetcode-solutions/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Enumeration
 |  |
@@ -1167,6 +1168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3699-number-of-zigzag-arrays-i](https://github.com/sakshi1755/leetcode-solutions/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sakshi1755/leetcode-solutions/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/sakshi1755/leetcode-solutions/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sakshi1755/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
